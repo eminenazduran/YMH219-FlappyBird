@@ -2,7 +2,7 @@
 
 ## 1. Proje Adı ve Kısa Açıklama
 **Proje Adı:** Flappy Bird Benzeri Masaüstü Oyunu (`YMH219-FlappyBird`)  
-**Ders:** Nesne Tabanlı Programlama (YMH 219) — 3. Uygulama Ödevi  
+**Ders:** Nesne Tabanlı Programlama (YMH 219) — Uygulama Ödevi  
 
 **Projenin Amacı:**  
 Bu proje, **Windows Forms** üzerinde zamanlayıcı (`Timer`) ve klavye/fare olaylarının (`KeyDown`, `KeyUp`, `PreviewKeyDown`, `MouseDown`) kullanıldığı nesne tabanlı bir masaüstü oyunudur. Projenin temel amacı; görsel bileşenlerin (`PictureBox`, `Panel`, `Label`) çalışma zamanında hareket ettirilmesi, sınır kesişimleriyle (`Bounds.IntersectsWith`) çarpışma kontrolünün gerçekleştirilmesi ve oyun durumunun (skor, hız, seviye, zorluk, oyuncu ve engel nesneleri) **Nesne Tabanlı Programlama (OOP)** ilkelerine uygun sınıflar aracılığıyla yönetilmesidir.
