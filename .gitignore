@@ -1,0 +1,37 @@
+## Visual Studio ve .NET Derleme Çıktıları
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio Kullanıcı ve Önbellek Klasörleri
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+## Rider / VS Code Klasörleri
+.idea/
+.vscode/
+
+## Yayınlama ve Paket Klasörleri
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+publish/
+*.nupkg
+*.snupkg
+
+## Geçici Dosyalar
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+Thumbs.db
+.DS_Store
